@@ -130,8 +130,7 @@ nav a:hover, .footer-links a:hover {
 
 .appearance-switch {
   padding: 0;
-  border: 1px solid var(--line);
-  border-radius: 6px;
+  border: 0;
   background: transparent;
   color: inherit;
   width: 36px;
@@ -143,7 +142,6 @@ nav a:hover, .footer-links a:hover {
 
 .appearance-switch:hover, .appearance-switch[aria-pressed="true"] {
   color: var(--accent-ink);
-  border-color: var(--accent-ink);
 }
 
 .appearance-switch:focus-visible {
