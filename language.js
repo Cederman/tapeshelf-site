@@ -11,8 +11,24 @@
     }
     savedLanguage = localStorage.getItem(preferenceKey);
   } catch {
-    // The language links and browser preference still work with storage blocked.
+    // The dropdown and browser preference still work with storage blocked.
   }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const dropdown = document.querySelector("select.language-switch");
+    if (!dropdown) return;
+    const currentPage = dropdown.querySelector("option[selected]").value;
+    dropdown.value = currentPage;
+    dropdown.hidden = false;
+    window.addEventListener("pageshow", () => {
+      dropdown.value = currentPage;
+    });
+    dropdown.addEventListener("change", () => {
+      const destination = new URL(dropdown.value, url);
+      destination.hash = window.location.hash;
+      window.location.assign(destination);
+    });
+  });
 
   // The Swedish URL is a standalone page. Only the default page detects a language.
   if (pageLanguage !== "en" || explicitLanguage === "en") return;

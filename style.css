@@ -111,21 +111,24 @@ nav a:hover, .footer-links a:hover {
   gap: 12px;
 }
 
-.language-switch {
-  gap: 10px;
-  padding-inline-start: 16px;
-  border-inline-start: 1px solid var(--line);
-  white-space: nowrap;
-}
-
-.language-switch [aria-current] {
-  color: var(--accent-ink);
+.language-switch, .language-link {
+  font: inherit;
   font-size: 13px;
   font-weight: 680;
 }
 
-.language-switch a {
-  font-size: 13px;
+.language-switch {
+  min-height: 36px;
+  padding-inline: 5px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.language-switch:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
 }
 
 .appearance-switch {
@@ -495,12 +498,6 @@ h2 {
     grid-column: 1 / -1;
     justify-self: end;
     gap: 8px;
-  }
-
-  .language-switch {
-    gap: 8px;
-    padding-inline-start: 0;
-    border: 0;
   }
 
   .hero {

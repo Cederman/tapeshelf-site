@@ -10,10 +10,10 @@
   <link rel="alternate" hreflang="en" href="https://cederman.github.io/tapeshelf-site/">
   <link rel="alternate" hreflang="sv" href="https://cederman.github.io/tapeshelf-site/sv/">
   <link rel="alternate" hreflang="x-default" href="https://cederman.github.io/tapeshelf-site/">
-  <script src="../language.js"></script>
+  <script src="../language.js?v=2"></script>
   <script src="../appearance.js"></script>
   <link rel="icon" href="../assets/tape-shelf.png" type="image/png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css?v=2">
 </head>
 <body>
   <header class="site-header">
@@ -28,10 +28,11 @@
         <a href="#contribute">Bidra</a>
       </nav>
       <div class="header-settings">
-        <nav class="language-switch" aria-label="Språk">
-          <a href="../index.html?lang=en" lang="en" hreflang="en">English</a>
-          <span lang="sv" aria-current="page">Svenska</span>
-        </nav>
+        <select class="language-switch" aria-label="Språk" hidden>
+          <option value="../index.html?lang=en" lang="en">English</option>
+          <option value="./index.html?lang=sv" lang="sv" selected>Svenska</option>
+        </select>
+        <noscript><a class="language-link" href="../index.html?lang=en" lang="en" hreflang="en">English</a></noscript>
         <button class="appearance-switch" type="button" aria-label="Mörkt läge" title="Mörkt läge" aria-pressed="false" hidden>
           <span aria-hidden="true">◐</span>
         </button>
