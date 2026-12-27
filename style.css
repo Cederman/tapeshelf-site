@@ -195,13 +195,19 @@ h1 em {
   color: var(--muted);
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 27px;
+}
+
 .button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 21px;
   min-height: 52px;
-  margin-top: 27px;
   padding: 11px 20px;
   border-radius: 6px;
   background: var(--gold);
@@ -213,6 +219,18 @@ h1 em {
 
 .button:hover {
   background: #ffd297;
+}
+
+.button-secondary {
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+}
+
+.button-secondary:hover {
+  border-color: var(--accent-ink);
+  background: var(--surface);
+  color: var(--accent-ink);
 }
 
 .hero .button:focus-visible {
