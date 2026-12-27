@@ -141,15 +141,9 @@ nav a:hover, .footer-links a:hover {
   cursor: pointer;
 }
 
-.appearance-switch:hover {
+.appearance-switch:hover, .appearance-switch[aria-pressed="true"] {
   color: var(--accent-ink);
   border-color: var(--accent-ink);
-}
-
-.appearance-switch[aria-pressed="true"] {
-  color: var(--night);
-  background: var(--gold);
-  border-color: var(--gold);
 }
 
 .appearance-switch:focus-visible {
