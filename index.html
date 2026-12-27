@@ -13,7 +13,8 @@
   <script src="language.js?v=2"></script>
   <script src="appearance.js"></script>
   <link rel="icon" href="assets/tape-shelf.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="demo.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -60,10 +61,17 @@
         <h2 id="demo-title">Go back for another look</h2>
         <p>Drag the playhead back a few seconds. Tape Shelf keeps recording while you watch the scene again. Choose <strong>Go Live</strong> to return to the picture coming in.</p>
       </div>
-      <figure class="demo-poster">
-        <img src="assets/summer-tape.webp" width="1200" height="400" alt="" loading="lazy">
-        <figcaption>Demo video coming soon</figcaption>
-      </figure>
+      <div class="demo-player">
+        <video controls playsinline preload="none" width="1920" height="1080"
+               src="assets/the-look-back.mp4" poster="assets/summer-tape.webp"
+               aria-label="Tape Shelf demo, 28 seconds, no sound" aria-describedby="demo-description">
+          <a href="assets/the-look-back.mp4">Watch the Tape Shelf demo (MP4)</a>
+        </video>
+        <button class="demo-play" type="button" hidden>
+          <span>Play demo <time datetime="PT28S">0:28</time></span>
+        </button>
+        <p id="demo-description" class="visually-hidden">A woman jumps off a dock. The jump plays again while the recording timer advances. Go Live shows her waving from the water. Later, a search for “dock” in Archive brings up the saved chapter.</p>
+      </div>
     </section>
 
     <section class="workflow wrap" aria-labelledby="workflow-title">

@@ -29,7 +29,7 @@
   box-sizing: border-box;
 }
 
-body, h1, h2, h3, p, figure, dl, dd {
+body, h1, h2, h3, p, dl, dd {
   margin: 0;
 }
 
@@ -268,31 +268,68 @@ h2 {
   line-height: 1.65;
 }
 
-.demo-poster {
+.demo-player {
   position: relative;
-  aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 9px;
   background: var(--night);
 }
 
-.demo-poster img {
+.demo-player video {
+  display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.demo-player video:not(:fullscreen) {
   object-fit: cover;
   object-position: 70% center;
 }
 
-.demo-poster figcaption {
+.demo-play {
   position: absolute;
-  bottom: 15px;
-  left: 15px;
-  padding: 8px 11px;
-  border-radius: 4px;
+  inset: 0;
+  padding: 16px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+}
+
+.demo-play span {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 15px;
+  border-radius: 6px;
   color: var(--paper);
-  background: #101b20;
+  background: var(--night);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.demo-play span::before {
+  content: "";
+  border-block: 7px solid transparent;
+  border-left: 11px solid var(--gold);
+}
+
+.demo-play time {
   font-size: 13px;
-  font-weight: 650;
+  font-weight: 500;
+}
+
+.demo-play:hover span, .demo-play:focus-visible span {
+  color: var(--gold);
+}
+
+.demo-play:focus-visible, .demo-player video:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: -4px;
 }
 
 .workflow {

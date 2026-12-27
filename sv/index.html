@@ -13,7 +13,8 @@
   <script src="../language.js?v=2"></script>
   <script src="../appearance.js"></script>
   <link rel="icon" href="../assets/tape-shelf.png" type="image/png">
-  <link rel="stylesheet" href="../style.css?v=2">
+  <link rel="stylesheet" href="../style.css?v=3">
+  <script src="../demo.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -60,10 +61,17 @@
         <h2 id="demo-title">Se scenen en gång till</h2>
         <p>Dra tidsmarkören några sekunder bakåt. Tape Shelf fortsätter spela in medan du tittar. Välj <strong lang="en">Go Live</strong> när du vill se bilden från spelaren igen.</p>
       </div>
-      <figure class="demo-poster">
-        <img src="../assets/summer-tape.webp" width="1200" height="400" alt="" loading="lazy">
-        <figcaption>Demofilm kommer snart</figcaption>
-      </figure>
+      <div class="demo-player">
+        <video controls playsinline preload="none" width="1920" height="1080"
+               src="../assets/the-look-back.mp4" poster="../assets/summer-tape.webp"
+               aria-label="Demofilm för Tape Shelf, 28 sekunder, engelsk text utan ljud" aria-describedby="demo-description">
+          <a href="../assets/the-look-back.mp4">Se demofilmen för Tape Shelf (MP4)</a>
+        </video>
+        <button class="demo-play" type="button" hidden>
+          <span>Se demofilmen <time datetime="PT28S">0:28</time></span>
+        </button>
+        <p id="demo-description" class="visually-hidden">En kvinna hoppar från bryggan. Hoppet visas igen medan inspelningstiden fortsätter att ticka. Med <span lang="en">Go Live</span> ser vi henne vinka från vattnet. Senare hittar vi kapitlet genom att söka på ”<span lang="en">dock</span>” i <span lang="en">Archive</span>.</p>
+      </div>
     </section>
 
     <section class="workflow wrap" aria-labelledby="workflow-title">
