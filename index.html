@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Watch the tapes you made. Tape Shelf digitizes VHS and 8 mm tapes on your Mac. Replay a scene while recording, find it again in Archive, or export a copy to share.">
+  <meta name="theme-color" content="#101b20">
+  <title>Tape Shelf — Digitize VHS and 8 mm tapes on Mac</title>
+  <link rel="canonical" href="https://cederman.github.io/tapeshelf-site/">
+  <link rel="alternate" hreflang="en" href="https://cederman.github.io/tapeshelf-site/">
+  <link rel="alternate" hreflang="sv" href="https://cederman.github.io/tapeshelf-site/sv/">
+  <link rel="alternate" hreflang="x-default" href="https://cederman.github.io/tapeshelf-site/">
+  <script src="language.js"></script>
+  <script src="appearance.js"></script>
+  <link rel="icon" href="assets/tape-shelf.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./index.html?lang=en">
+        <img src="assets/tape-shelf.png" width="38" height="38" alt="">
+        Tape Shelf
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#demo">Demo</a>
+        <a href="#setup">Setup</a>
+        <a href="#contribute">Contribute</a>
+      </nav>
+      <div class="header-settings">
+        <nav class="language-switch" aria-label="Language">
+          <span lang="en" aria-current="page">English</span>
+          <a href="sv/index.html?lang=sv" lang="sv" hreflang="sv">Svenska</a>
+        </nav>
+        <button class="appearance-switch" type="button" aria-label="Dark mode" title="Dark mode" aria-pressed="false" hidden>
+          <span aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">Watch the tapes<br><em>you made.</em></h1>
+          <p>You might hear yourself asking everyone to squeeze into the frame. Tape Shelf digitizes your VHS and 8 mm tapes on your Mac.</p>
+          <a class="button" href="https://github.com/Cederman/TapeShelf/releases/latest">View latest release <span aria-hidden="true">↗</span></a>
+          <p class="requirements">Apple silicon · macOS 26 or later</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo wrap" id="demo" aria-labelledby="demo-title">
+      <div class="demo-copy">
+        <h2 id="demo-title">Go back for another look</h2>
+        <p>Drag the playhead back a few seconds. Tape Shelf keeps recording while you watch the scene again. Choose <strong>Go Live</strong> to return to the picture coming in.</p>
+      </div>
+      <figure class="demo-poster">
+        <img src="assets/summer-tape.webp" width="1200" height="400" alt="" loading="lazy">
+        <figcaption>Demo video coming soon</figcaption>
+      </figure>
+    </section>
+
+    <section class="workflow wrap" aria-labelledby="workflow-title">
+      <h2 class="visually-hidden" id="workflow-title">From recording to export</h2>
+      <article>
+        <h3>Start with one tape</h3>
+        <p>Check the picture and sound in Viewfinder before you record.</p>
+      </article>
+      <article>
+        <h3>Find that scene later</h3>
+        <p>Name a chapter “First jump off the dock” so you can search for it in Archive the next time you want to watch.</p>
+      </article>
+      <article>
+        <h3>Keep the full recording</h3>
+        <p>Save a lossless MKV with chapters, or trim gaps and share a smaller MP4.</p>
+      </article>
+    </section>
+
+    <section class="setup" id="setup" aria-labelledby="setup-title">
+      <div class="wrap setup-inner">
+        <div>
+          <h2 id="setup-title">What you’ll need</h2>
+          <p>The hardware guide lists tested players and shows where to plug in each lead.</p>
+          <a class="text-link" href="https://github.com/Cederman/TapeShelf/blob/main/HARDWARE.md">Read the hardware guide <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="gear">
+          <div><dt>Mac</dt><dd>Apple silicon, macOS 26 or later</dd></div>
+          <div><dt>Tested adapter</dt><dd>Elgato Video Capture V2, revision 4002</dd></div>
+          <div><dt>Player</dt><dd>VHS deck or 8 mm camcorder with PAL composite output</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contribute wrap" id="contribute" aria-labelledby="contribute-title">
+      <div>
+        <h2 id="contribute-title">Help test another adapter</h2>
+        <p>So far, the only adapter tested for archival recording is the Elgato Video Capture V2. Have a different one? Try a short test movie if Tape Shelf can open it. If it never shows up in Viewfinder, that’s worth reporting too.</p>
+        <div class="contribute-links">
+          <a class="button" href="https://github.com/Cederman/TapeShelf/issues/5">Share a hardware report <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://github.com/Cederman/TapeShelf/blob/main/HARDWARE.md#record-a-test-movie">How to run the test <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="report">
+        <h3>What to include</h3>
+        <ul>
+          <li>Mac model and macOS version</li>
+          <li>Adapter model and revision, if known</li>
+          <li>Connector and expected video signal</li>
+          <li>Whether the device appeared and what picture or sound you got</li>
+          <li>Tape Shelf’s input report, if available</li>
+        </ul>
+        <p>Use footage you can discard. Leave personal footage, file paths and serial numbers out of the report.</p>
+        <a href="https://github.com/Cederman/TapeShelf/blob/main/HARDWARE.md#adding-a-capture-adapter">Guide for adding an adapter <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <a class="wordmark" href="./index.html?lang=en">
+      <img src="assets/tape-shelf.png" width="32" height="32" alt="">
+      Tape Shelf
+    </a>
+    <div class="footer-links">
+      <a href="https://github.com/Cederman/TapeShelf/releases">All releases <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/Cederman/TapeShelf">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
