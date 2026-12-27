@@ -105,6 +105,20 @@ nav a:hover, .footer-links a:hover {
   margin-inline-start: auto;
 }
 
+.main-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+}
+
+.github-link {
+  gap: 7px;
+}
+
+:root[data-appearance="dark"] .github-link img {
+  filter: invert(1);
+}
+
 .header-settings {
   display: flex;
   align-items: center;
@@ -493,17 +507,13 @@ h2 {
   }
 }
 
-@media (max-width: 600px) {
-  .wrap {
-    width: calc(100% - 40px);
-  }
-
+@media (max-width: 660px) {
   .header-inner {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: 1fr auto;
     min-height: 0;
-    gap: 8px 10px;
-    padding-block: 11px 12px;
+    gap: 4px 10px;
+    padding-block: 11px 8px;
   }
 
   .header-inner .wordmark {
@@ -511,30 +521,33 @@ h2 {
     font-size: 17px;
   }
 
-  .header-inner img {
+  .header-inner .wordmark img {
     width: 32px;
     height: 32px;
   }
 
-  nav {
-    gap: 12px;
-  }
-
-  nav a {
-    font-size: 13px;
-  }
-
   .main-nav {
-    justify-content: flex-end;
+    grid-column: 1 / -1;
+    justify-content: space-between;
     flex-wrap: wrap;
-    gap: 8px 13px;
+    gap: 8px;
     margin-inline-start: 0;
   }
 
+  .main-nav a {
+    font-size: 13px;
+  }
+
   .header-settings {
-    grid-column: 1 / -1;
-    justify-self: end;
+    grid-column: 2;
+    grid-row: 1;
     gap: 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .wrap {
+    width: calc(100% - 40px);
   }
 
   .hero {
@@ -589,15 +602,5 @@ h2 {
 
   .footer {
     min-height: 72px;
-  }
-}
-
-@media (max-width: 340px) {
-  nav {
-    gap: 8px;
-  }
-
-  nav a span {
-    display: none;
   }
 }
