@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Se filmerna du spelade in. Med Tape Shelf kan du digitalisera VHS- och 8 mm-band på Mac, se om en scen medan inspelningen pågår och spara en kopia att dela.">
+  <meta name="description" content="Digitalisera VHS- och 8 mm-band på Mac. Hitta scener med smarta kapitel, spara hela inspelningen som en förlustfri MKV-fil och dela en mindre MP4-fil.">
   <meta name="theme-color" content="#101b20">
   <title>Tape Shelf – Digitalisera VHS- och 8 mm-band på Mac</title>
   <link rel="canonical" href="https://cederman.github.io/tapeshelf-site/sv/">
@@ -13,8 +13,9 @@
   <script src="../language.js?v=2"></script>
   <script src="../appearance.js"></script>
   <link rel="icon" href="../assets/tape-shelf.png" type="image/png">
-  <link rel="stylesheet" href="../style.css?v=4">
-  <script src="../demo.js" defer></script>
+  <link rel="stylesheet" href="../style.css?v=5">
+  <script src="../demo.js?v=2" defer></script>
+  <script src="../links.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -25,8 +26,8 @@
       </a>
       <nav class="main-nav" aria-label="Huvudmeny">
         <a href="#demo">Demo</a>
+        <a href="#features">Funktioner</a>
         <a href="#setup">Utrustning</a>
-        <a href="#contribute">Bidra</a>
         <a class="github-link" href="https://github.com/Cederman/TapeShelf" aria-label="Tape Shelf på GitHub">
           <img src="../assets/github.svg" width="21" height="21" alt="">
           GitHub
@@ -50,20 +51,25 @@
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <h1 id="hero-title">Se filmerna<br><em>du spelade in.</em></h1>
-          <p>Kanske hör du dig själv säga ”Lite närmare varandra, så får alla plats.” Med Tape Shelf kan du digitalisera dina VHS- och 8 mm-band på din Mac.</p>
+          <p>Digitalisera VHS- och 8 mm-band på din Mac. Sök på kapitelnamn, spara en förlustfri MKV-fil och dela en mindre MP4-fil.</p>
           <div class="hero-actions">
-            <a class="button" href="https://github.com/Cederman/TapeShelf/releases/latest/download/TapeShelf.dmg">Hämta TapeShelf.dmg <span aria-hidden="true">↓</span></a>
-            <a class="button button-secondary" href="https://github.com/Cederman/TapeShelf/releases/latest">Se senaste versionen <span aria-hidden="true">↗</span></a>
+            <a class="button" href="https://github.com/Cederman/TapeShelf/releases/latest/download/TapeShelf.dmg">Hämta för Mac <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#demo">Se demofilmen <time datetime="PT28S">0:28</time></a>
           </div>
-          <p class="requirements">Apple-chip · macOS 26 eller senare</p>
+          <p class="requirements">Apple-chip · macOS 26 eller senare · <a href="https://github.com/Cederman/TapeShelf/releases/latest">Versionsnyheter</a></p>
         </div>
       </div>
     </section>
 
     <section class="demo wrap" id="demo" aria-labelledby="demo-title">
       <div class="demo-copy">
-        <h2 id="demo-title">Se scenen en gång till</h2>
-        <p>Dra tidsmarkören några sekunder bakåt. Tape Shelf fortsätter spela in medan du tittar. Välj <strong lang="en">Go Live</strong> när du vill se bilden från spelaren igen.</p>
+        <p class="eyebrow">Inspelning och repris</p>
+        <h2 id="demo-title">Se hoppet en gång till</h2>
+        <p>Dra tidsmarkören några sekunder bakåt. Tape Shelf fortsätter spela in medan du ser hoppet igen. Välj <strong lang="en">Go Live</strong> för att komma ikapp eller titta på tv:n med AirPlay.</p>
+        <details class="more">
+          <summary>Vad spelar Tape Shelf in?</summary>
+          <p>Tape Shelf sparar hela PAL-bilden och båda ljudkanalerna från adaptern utan kvalitetsförlust. Varje del av inspelningen kontrolleras. Du kan stänga av ljudet på din Mac utan att det påverkar inspelningen.</p>
+        </details>
       </div>
       <div class="demo-player">
         <video controls playsinline preload="none" width="1920" height="1080"
@@ -78,27 +84,76 @@
       </div>
     </section>
 
-    <section class="workflow wrap" aria-labelledby="workflow-title">
-      <h2 class="visually-hidden" id="workflow-title">Från inspelning till export</h2>
-      <article>
-        <h3>Börja med ett band</h3>
-        <p>Kontrollera bild och ljud i <span lang="en">Viewfinder</span> innan du börjar spela in.</p>
-      </article>
-      <article>
-        <h3>Hitta tillbaka till scenen</h3>
-        <p>Döp ett kapitel till ”Första hoppet från bryggan” så kan du söka på namnet i <span lang="en">Archive</span> nästa gång du vill se scenen.</p>
-      </article>
-      <article>
-        <h3>Spara hela inspelningen</h3>
-        <p>Spara en förlustfri MKV med kapitel, eller klipp bort tomma partier och dela en mindre MP4-fil.</p>
-      </article>
+    <section class="chapters wrap" id="features" aria-labelledby="chapters-title">
+      <div class="chapter-copy">
+        <p class="eyebrow">Smarta kapitel</p>
+        <h2 id="chapters-title">Två vinklar, ett dopp</h2>
+        <p>När du väljer <strong lang="en">Find Scenes</strong> under <span lang="en">Chapters</span> jämför Tape Shelf scenerna direkt på din Mac med Apples ramverk Vision. Hoppet och vinkningen kan höra ihop medan middagen blir ett nytt kapitel.</p>
+        <p>En ofylld flagga visar ett kapitelförslag. Granska det och välj själv. Döp kapitlet till ”Vid bryggan” så hittar du det genom att söka på ”bryggan” i <span lang="en">Archive</span>.</p>
+        <a class="text-link" href="#exports">Jämför exportformat <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="example">
+        <figcaption>Sommar vid sjön</figcaption>
+        <fieldset class="switcher">
+          <legend class="visually-hidden">Jämför kapitlens starttider i exemplet</legend>
+          <label><input type="radio" name="movie" value="mkv" checked>MKV · Hela bandet</label>
+          <label><input type="radio" name="movie" value="mp4">MP4 · Klippt</label>
+        </fieldset>
+        <div class="film" aria-hidden="true">
+          <span class="flag start">00:00</span>
+          <span class="flag supper"><span class="full">01:04</span><span class="trimmed">00:45</span></span>
+          <span class="shot jump"></span>
+          <span class="shot wave"></span>
+          <span class="gap"><span>19 s</span></span>
+          <span class="shot table"></span>
+          <span class="name start">Vid bryggan</span>
+          <span class="name supper">Middag</span>
+        </div>
+        <p class="example-note" aria-live="polite" aria-atomic="true">
+          <span class="visually-hidden">”Vid bryggan” börjar vid 00:00. </span>
+          <span class="full">I MKV-filen är det 19 sekunder långa uppehållet kvar. ”Middag” börjar vid <b>01:04</b>.</span>
+          <span class="trimmed">Klipp bort partiet från 00:45 till 01:04. Då börjar ”Middag” vid <b>00:45</b> i MP4-filen.</span>
+        </p>
+      </figure>
+    </section>
+
+    <section class="exports wrap" id="exports" aria-labelledby="export-title">
+      <div>
+        <p class="eyebrow">Smart Trim och export</p>
+        <h2 id="export-title">Spara bandet. Dela filmen.</h2>
+        <p><span lang="en">Smart Trim</span> markerar avsnitt som kan vara tomma, till exempel en lång blåbild med svagt ljud. Förhandsgranska övergången och välj vad du vill klippa bort i MP4-filen. En kapitelmarkering tar aldrig bort något.</p>
+      </div>
+      <div class="formats">
+        <article>
+          <span class="file" aria-hidden="true">MKV</span>
+          <div>
+            <h3>Förlustfri MKV</h3>
+            <p>Spara hela inspelningen i en fil med originalbild, båda ljudkanalerna och inbäddade kapitel. I en spelare med kapitelstöd kan du välja kapitel efter namn.</p>
+            <details class="more">
+              <summary>Bild och ljud</summary>
+              <p>FFV1 bevarar båda delbilderna i varje PAL-bild på 720 × 576 pixlar. Ljudet sparas som 16-bitars PCM med 48 kHz. Kapitel med en hel bild får en miniatyrbild. Klipp i <span lang="en">Smart Trim</span> påverkar inte MKV-filen.</p>
+            </details>
+          </div>
+        </article>
+        <article>
+          <span class="file" aria-hidden="true">MP4</span>
+          <div>
+            <h3>MP4 att dela</h3>
+            <p>Exportera en mindre film från <span lang="en">Smart Trim</span>. Kapitelrubrikerna följer med och starttiderna anpassas efter dina klipp.</p>
+            <details class="more">
+              <summary>Bild, ljud och klipp</summary>
+              <p>H.264 med 50 bilder per sekund och AAC-ljud i mono eller stereo. Om du exporterar ett avsnitt, en höjdpunkt eller flera inspelningar tillsammans följer varken kapitel eller klipp från <span lang="en">Smart Trim</span> med.</p>
+            </details>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section class="setup" id="setup" aria-labelledby="setup-title">
       <div class="wrap setup-inner">
         <div>
           <h2 id="setup-title">Det här behöver du</h2>
-          <p>I guiden ser du vilka spelare vi har testat och hur du kopplar in utrustningen.</p>
+          <p>Anslut spelaren till adaptern. Kontrollera bilden och ljudnivåerna i <span lang="en">Viewfinder</span> innan du börjar spela in.</p>
           <a class="text-link" href="https://github.com/Cederman/TapeShelf/blob/main/HARDWARE.md" hreflang="en">Läs utrustningsguiden på engelska <span aria-hidden="true">↗</span></a>
         </div>
         <dl class="gear">
@@ -109,27 +164,27 @@
       </div>
     </section>
 
-    <section class="contribute wrap" id="contribute" aria-labelledby="contribute-title">
-      <div>
-        <h2 id="contribute-title">Hjälp till att testa fler adaptrar</h2>
-        <p>Hittills har vi bara testat Elgato Video Capture V2 för inspelning till arkivet. Har du en annan adapter? Prova att spela in en kort testfilm om Tape Shelf kan öppna den. Berätta gärna om adaptern inte ens dyker upp i <span lang="en">Viewfinder</span>.</p>
+    <section class="contribute wrap" aria-labelledby="contribute-title">
+      <details>
+        <summary id="contribute-title">Har du en annan adapter?</summary>
+        <p id="contribute">Vi har testat inspelning till arkivet med Elgato Video Capture V2. Med andra kompatibla enheter kan du spela in en kort testfilm i QuickTime-format utanför arkivet. Berätta gärna om adaptern inte ens dyker upp i <span lang="en">Viewfinder</span>.</p>
         <div class="contribute-links">
           <a class="button" href="https://github.com/Cederman/TapeShelf/issues/new?title=Test+av+videoadapter&amp;body=%23%23%23+Vilken+adapter+testade+du%3F%0A%0A%3C!--+Ange+modell+och+h%C3%A5rdvarurevision+om+du+k%C3%A4nner+till+dem.+--%3E%0A%0A%23%23%23+Din+utrustning%0A%0A%3C!--+Mac-modell%2C+versioner+av+macOS+och+Tape+Shelf%2C+kontakt+och+f%C3%B6rv%C3%A4ntad+bildsignal.+--%3E%0A%0A%23%23%23+Hur+gick+det%3F%0A%0A%3C!--+D%C3%B6k+adaptern+upp+i+Viewfinder%3F+Vad+s%C3%A5g+och+h%C3%B6rde+du%3F+--%3E%0A%0A%23%23%23+Rapport+om+videoing%C3%A5ngen+(valfritt)%0A%0A%3C!--+Ta+bort+privata+uppgifter%2C+s%C3%B6kv%C3%A4gar+och+serienummer+innan+du+klistrar+in+rapporten.+--%3E">Rapportera hur det gick <span aria-hidden="true">↗</span></a>
           <a class="text-link" href="https://github.com/Cederman/TapeShelf/blob/main/HARDWARE.md#record-a-test-movie" hreflang="en">Så testar du (på engelska) <span aria-hidden="true">↗</span></a>
         </div>
-      </div>
-      <div class="report">
-        <h3>Ta med i rapporten</h3>
-        <ul>
-          <li>Mac-modell och macOS-version</li>
-          <li>Adapterns modell och hårdvarurevision, om du känner till den</li>
-          <li>Vilken kontakt du använde och vilken bildsignal du förväntade dig</li>
-          <li>Om adaptern dök upp och vilken bild eller vilket ljud du fick</li>
-          <li>Tape Shelfs rapport om videoingången, om du kan kopiera den</li>
-        </ul>
-        <p>Använd testmaterial som du kan radera efteråt. Lämna privata filmer, sökvägar och serienummer utanför rapporten.</p>
-        <a href="https://github.com/Cederman/TapeShelf/blob/main/HARDWARE.md#adding-a-capture-adapter" hreflang="en">Så lägger du till stöd för en adapter (på engelska) <span aria-hidden="true">↗</span></a>
-      </div>
+        <div class="report">
+          <h3>Ta med i rapporten</h3>
+          <ul>
+            <li>Mac-modell och macOS-version</li>
+            <li>Adapterns modell och hårdvarurevision, om du känner till den</li>
+            <li>Vilken kontakt du använde och vilken bildsignal du förväntade dig</li>
+            <li>Om adaptern dök upp och vilken bild eller vilket ljud du fick</li>
+            <li>Tape Shelfs rapport om videoingången, om du kan kopiera den</li>
+          </ul>
+          <p>Använd testmaterial som du kan radera efteråt. Lämna privata filmer, sökvägar och serienummer utanför rapporten.</p>
+          <a href="https://github.com/Cederman/TapeShelf/blob/main/HARDWARE.md#adding-a-capture-adapter" hreflang="en">Så lägger du till stöd för en adapter (på engelska) <span aria-hidden="true">↗</span></a>
+        </div>
+      </details>
     </section>
   </main>
 
@@ -139,9 +194,22 @@
       Tape Shelf
     </a>
     <div class="footer-links">
+      <a href="#contribute">Bidra</a>
       <a href="https://github.com/Cederman/TapeShelf/releases">Alla versioner <span aria-hidden="true">↗</span></a>
       <a href="https://github.com/Cederman/TapeShelf">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
+
+  <dialog class="access" aria-labelledby="access-title" aria-describedby="access-info">
+    <h2 id="access-title">Tape Shelf på GitHub</h2>
+    <div id="access-info">
+      <p class="release">Just nu finns det ingen offentlig nedladdning på den här adressen. Om du har åtkomst kan du logga in på GitHub för att se tillgängliga versioner.</p>
+      <p class="project">För att se sidan behöver du tillgång till Tape Shelf på GitHub. Logga in på GitHub om du har behörighet.</p>
+    </div>
+    <form method="dialog">
+      <button class="button" autofocus>Stäng</button>
+      <a class="text-link">Öppna GitHub <span aria-hidden="true">↗</span></a>
+    </form>
+  </dialog>
 </body>
 </html>
